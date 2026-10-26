@@ -80,10 +80,9 @@ skill extraction and semantic comparison
 - Learn Docker, cloud deployment and MLOps fundamentals
 - Contribute to open-source projects
 - Gain practical experience through a Data Science or AI internship
-
+- 
 ## 📫 Connect With Me
 
-- LinkedIn: [Mary sneha](www.linkedin.com/in/mary-sneha)
-- Portfolio: [My Portfolio](YOUR_PORTFOLIO_URL)
-- Email: jeyakumarsneha21@gmail.com
-
+- **LinkedIn:** [Mary Sneha](https://www.linkedin.com/in/mary-sneha/)
+- **Portfolio:** [My Portfolio](https://mary-sneha-portfolio.vercel.app/)
+- **Email:** [jeyakumarsneha21@gmail.com](mailto:jeyakumarsneha21@gmail.com)
