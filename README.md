@@ -35,7 +35,7 @@ transactions and produce a fraud probability, risk level and review decision.
 **Technologies:** Python, Pandas, Scikit-learn, classification algorithms,
 model evaluation, FastAPI and Git
 
-### 📄 AI Resume Analyzer — In Progress
+### 📄 AI Resume Analyzer 
 
 An AI-powered application that compares a resume with a job description and
 generates a match score, matched skills, missing skills and personalized
